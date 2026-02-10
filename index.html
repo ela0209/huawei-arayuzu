@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huawei Arayüzü - Ela Karaçay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="img/huawei_logo.png" alt="Huawei">
+        </div>
+        <nav class="nav-links">
+            <a href="#home">Telefonlar, PC ve Diğerleri</a>
+            <div class="dropdown">
+                <a href="#business" class="dropbtn">İş İçin ▾</a>
+                <div class="dropdown-content">
+                    <a href="#">Enterprise</a>
+                    <a href="#">Operatörler</a>
+                    <a href="#">Huawei Cloud</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#about" class="dropbtn">Huawei Hakkında ▾</a>
+                <div class="dropdown-content">
+                    <a href="#">Kurumsal Bilgiler</a>
+                    <a href="#">Haberler</a>
+                    <a href="#">Etkinlikler</a>
+                </div>
+            </div>
+        </nav>
+        <div class="nav-icons">🔍 👤</div>
+    </header>
+
+    <section class="slider" id="home">
+        <div class="slide active">
+            <img src="img/huaweinovapro.avif" alt="Nova 14 Pro">
+            <div class="slide-content">
+                <h1>HUAWEI nova 14 Pro</h1>
+                <p>Profesyonel Portreler</p>
+                <button class="btn-primary">Keşfet</button>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="img/huaweiwatchbüyük.jpg" alt="Watch GT 6">
+            <div class="slide-content">
+                <h1>WATCH GT 6 Pro</h1>
+                <p>21 Güne Varan Pil Ömrü</p>
+                <button class="btn-primary">İncele</button>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="img/huaweifreeclip.avif" alt="FreeClip 2">
+            <div class="slide-content">
+                <h1>HUAWEI FreeClip 2</h1>
+                <p>Tarzına Kulak Ver</p>
+                <button class="btn-primary">Keşfet</button>
+            </div>
+        </div>
+        <button class="slider-btn prev" onclick="moveSlide(-1)">❮</button>
+        <button class="slider-btn next" onclick="moveSlide(1)">❯</button>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title">Öne Çıkanlar</h2>
+        
+        <div class="product-grid">
+            <div class="card large hover-card">
+                <div class="card-text">
+                    <span class="tag">Ürünler</span>
+                    <h3>Huawei IdeaHub</h3>
+                    <p>Yeni Stil Akıllı Ofis</p>
+                </div>
+                <img src="img/huawei ideahub.avif" alt="IdeaHub">
+            </div>
+            <div class="card small hover-card">
+                <div class="card-text">
+                    <span class="tag">Ürünler</span>
+                    <h3>nova 14 Pro</h3>
+                    <p>Ön ödeme fırsatlarını kaçırma</p>
+                </div>
+                <img src="img/huaweinovapro2.avif" alt="Nova 14 2">
+            </div>
+        </div>
+
+        <div class="secondary-grid">
+            <div class="card hover-card">
+                <img src="img/huawei watch.avif" alt="Watch Lifestyle">
+            </div>
+            <div class="card hover-card">
+                <img src="img/huawei freeclip.avif" alt="Freeclip Lifestyle">
+            </div>
+        </div>
+
+        <section class="business-section" id="business">
+            <h2 class="section-title">Teknoloji ve İnovasyon</h2>
+            <div class="arge-banner">
+                <img src="img/huaweiarge.avif" alt="Ar-Ge Merkezi">
+                <div class="arge-text">
+                    <h3>Turkishtime AR-GE Merkezleri</h3>
+                    <p>Araştırma Sonuçları Yayınlandı</p>
+                    <button class="btn-white">Detaylar</button>
+                </div>
+            </div>
+
+            <div class="news-grid">
+                <div class="news-item">
+                    <img src="img/huaweicloud.webp" alt="Cloud">
+                    <p>2025.12.08</p>
+                    <h4>Huawei Cloud Türkiye Liderliği</h4>
+                </div>
+                <div class="news-item">
+                    <img src="img/huawei watch d2.webp" alt="Watch D2">
+                    <p>2025.11.27</p>
+                    <h4>Yeni Nesil Sağlık: Watch D2</h4>
+                </div>
+                <div class="news-item">
+                    <img src="img/huawei watch küçük.avif" alt="Watch Sport">
+                    <p>2025.11.06</p>
+                    <h4>Spor Teknolojilerinde Yenilik</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="about">
+        <p>©2025 Huawei Technologies Co., Ltd. | İleri Web Tasarımı Dersi | Ela KARAÇAY</p>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        function moveSlide(n) {
+            slides[slideIndex].classList.remove('active');
+            slideIndex = (slideIndex + n + slides.length) % slides.length;
+            slides[slideIndex].classList.add('active');
+        }
+        setInterval(() => moveSlide(1), 6000);
+    </script>
+</body>
+</html>
